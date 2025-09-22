@@ -1,0 +1,56 @@
+/* pseudo classe é uma palavra-chave adicionada a seletores que especifica um estado especial do elemento selecionado */ 
+
+.box1{
+    background-color: brown;
+    color: antiquewhite;
+    width: 250px;
+    height: 30px;
+    text-align: center;
+}
+
+.box1:hover{ /* pseudo classe que muda a cor de fundo quando o usuário passa o mouse  */
+    background-color: blueviolet;
+    font-size: 20px;
+    width: 250px;
+    height: 200px;
+    padding: 50px;
+    text-align: center;
+
+}
+
+div > p{ /* especifica a tag do div ou class/id */
+    display: none; /* pseudo classe que não mostra a tag */
+}
+
+div:hover > p{
+    display: inline; /* pseudo classe que mostra na mesma linha */
+    color: chartreuse;
+}
+
+
+.box2{
+    background-color: brown;
+    color: antiquewhite;
+    width: 250px;
+    height: 30px;
+    text-align: center;
+}
+
+.box2:hover{ /* pseudo classe que muda a cor de fundo quando o usuário passa o mouse  */
+    background-color: blueviolet;
+    font-size: 20px;
+    width: 250px;
+    height: 200px;
+    padding: 50px;
+    text-align: center;
+
+}
+
+div > p{ /* especifica a tag do div ou class/id */
+    display: none; /* pseudo classe que não mostra a tag */
+}
+
+div:hover > p{
+    display: inline; /* pseudo classe que mostra na mesma linha */
+    color: chartreuse;
+}

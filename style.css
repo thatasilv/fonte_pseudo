@@ -1,3 +1,92 @@
-.mus{
+/*  */
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Asimovian&family=Dancing+Script:wght@400..700&display=swap');
+
+* {
+    margin: 0%;
+}
+
+body{
+    background-color: rgb(36, 36, 36);
+}
+
+h1, h2 { /* lista de seletores */
+    font-family: ;
+    font-weight: bold;
+    font-style: normal;
+}
+
+h1{
+    text-align: center;
+    color: white;
+}
+
+h2{
+    color: rgb(173, 43, 43);
+}
+
+p{
+    color: rgb(43, 43, 43);
     
 }
+
+
+
+.box1{
+    background-color: rgb(220, 203, 242); /* cor de fundo da caixa */
+    width: 400px; /* altura da caixa */
+    height: 300px; /* largura da caixa */
+    padding: 80px; /*  */
+    margin: 50px;
+    border-radius: 15px;
+    border: 250px;
+
+    font-family: "Dancing Script", cursive; /* altera a fonte */
+    font-weight: bolder;
+    font-style: oblique;
+}
+
+.box2{
+    background-color: rgb(242, 203, 203);
+    width: 400px;
+    height: 250px;
+    padding: 80px;
+    margin: 50px;
+    border-radius: 15px;
+    border: 250px;
+
+    font-family: "Dancing Script", cursive;
+    font-optical-sizing: auto;
+    font-weight: <weight>;
+    font-style: normal;
+}
+
+.box3 {
+    background-color: rgb(242, 203, 234);
+    width: 400px;
+    height: 300px;
+    padding: 80px;
+    margin: 50px;
+    border-radius: 15px;
+    border: 250px;
+
+    font-family: cursive;
+    font-size: 1em; /* multiplica do valor original, normalmente 16px */
+    text-align: justify;
+    text-indent: 30px;
+}
+
+
+/* Medidas de Fontes
+ (px, cm, mm, em, vw, vh, %)
+mais usados: px e em, principalmente para tamanho de fonte
+
+
+#p1{
+    font-size: 16px;
+}
+
+
+
+*/
